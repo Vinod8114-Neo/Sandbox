@@ -15,5 +15,5 @@ app = FastAPI(
 )
 def get_message():
     return {
-        "message": "Main"
+        "message": "B1"
     }
